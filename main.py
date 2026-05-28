@@ -1,8 +1,14 @@
-from guest import Guest
+class Player:
+    def __init__(self, name, health):
+        self.name = name
+        self.health = health 
 
-def main():
-    guest1 = Guest("John Doe", "john@example.com", "123456789", True)
-    print(guest1)
+    def display_name(self):
+        print(f'{self.name} has 100 hp')
+    def remain_hp(self, remain_hp):
+        self.health -= remain_hp
+        print(f'{self.name} now has got {self.health}')
 
-if __name__ == "__main__":
-    main()
+d = Player('ivan', 100)
+d.display_name()
+d.remain_hp(50)       
